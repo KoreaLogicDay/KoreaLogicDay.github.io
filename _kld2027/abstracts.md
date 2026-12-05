@@ -28,7 +28,11 @@ Text of the abstract.
 
 ## Invited Talks
 
-TBA
+### Eunsuk Yang (Jeonbuk National University)
+
+**Identity-less commutative semilinear logics**
+
+We deal with fuzzy logics based on identity-less functions on the real unit interval [0, 1]. To be more exact, mcnorms (binary monotone commutative fuzzy operations) are first introduced as non-associative commutative identity-less functions on [0, 1]. Next, logics based on mcanorms (mcnorms satisfying aggregation) and their matrix semantics are introduced. Thirdly, residuations and characterizations on mcanorms and mcanorms are discussed. Finally, standard completeness results are established for the logics.
 
 
 ## Invited Talks (Students)
