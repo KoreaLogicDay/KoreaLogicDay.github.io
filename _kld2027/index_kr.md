@@ -66,15 +66,15 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 * [김준희](https://kim-joonhee.github.io) (고등과학원)
 * [양은석](https://philpeople.org/profiles/eunsuk-yang) (전북대학교)
 * 이찬우 (아주대학교)
+* [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교)
 * [이효윤](https://sites.google.com/view/hyoyoonlee/home) (서강대학교)
 * [전한울](https://hanuljeon95.github.io) (TU Wien)
-* 현지훈 (KAIST)
 
 ### 초청 발표 (학생)
 
 * [김연홍](https://kyh155727.github.io/) (전북대학교)
+* 박찬진 (울산과학기술원)
 * Jaden Jorradol (KAIST)
-* 추후 공지
 
 ### 집합론 겨울학교
 

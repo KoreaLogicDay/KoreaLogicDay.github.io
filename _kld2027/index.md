@@ -62,18 +62,18 @@ This year, the Korea Logic Day is held together with the **Set Theory Winter Sch
 
 ### Invited Talks
 
-* Jihoon Hyun (KAIST)
 * [Hanul Jeon](https://hanuljeon95.github.io) (TU Wien)
 * [Joonhee Kim](https://kim-joonhee.github.io) (KIAS)
 * Chanwoo Lee (Ajou University)
 * [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) (Sogang University)
+* [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) (Seoul National University)
 * [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) (Jeonbuk National University)
 
 ### Invited Talks (Students)
 
 * Jaden Jorradol (KAIST)
 * [Yeonhong Kim](https://kyh155727.github.io/) (Jeonbuk National University)
-* TBA
+* Chanjin Park (UNIST)
 
 ### Set Theory Winter School
 

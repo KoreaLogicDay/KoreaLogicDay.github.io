@@ -55,7 +55,7 @@ iRRAM is a C++ library for Exact Real Computation: processing continuous data (a
 
 Semilinear logics are based on a Hilbert-style metarule called the semilinearity property (SLP): if Γ, 𝜑 → 𝜓 ⊢ 𝜒 and Γ, 𝜓 → 𝜑 ⊢ 𝜒 then Γ ⊢ 𝜒. This rule ensures that the logic is complete with respect to the class of models that are linearly ordered by the matrix preorder induced by the implication. If we can establish a generalized form of the deduction theorem, called the parametrized local deduction theorem (PLDTM), we can reduce the metarule to a class of axioms, called prelinearity. In Cintula–Noguera–Horčík’s weakly implicative logic framework, PLDTM can be established by using the residuated unit 1, and PLDTM says that, in substructural logics, the premises of a Hilbert-style consequence can be described in the form of iterated and conjuncted deduction terms when they are discharged into the conclusion. In this presentation, we investigate the method for generalizing the result to substructural logics syntactically lacking 1, using formulas that we call local units. Based on this approach, we provide a simple axiomatic system of a semilinear logic that a class of unit-free substructural fuzzy logics, such as generalizations of left-continuous overlap function logics and left-continuous m(c)anorm-based logics, probably share.
 
-### 박찬진 (UNIST)
+### Chanjin Park (UNIST)
 
 **computability and geometry**
 
