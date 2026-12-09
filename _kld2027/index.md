@@ -140,7 +140,7 @@ The Sixth Korea Logic Day 2027 and the Set Theory Winter School are hosted by th
 
 The event is organized by the following institutions:
 
-- [Changwon National University, Dept. of Mathematics and Statistics](https://www.changwon.ac.kr/math/main.do)
+- [Changwon National University, Department of Mathematics](https://www.changwon.ac.kr/math/main.do)
 - [Hallym University, Division of Humanities (Major in Philosophy)](https://www.hallym.ac.kr/sites/phil/index.do)
 - [Yonsei University, Department of Mathematics](https://math.yonsei.ac.kr)
 
