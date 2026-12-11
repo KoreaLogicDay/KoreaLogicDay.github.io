@@ -34,7 +34,7 @@ Text of the abstract.
 
 수학적 개념, 명제, 정리, 증명 등을 이해한다는 것은 무엇인가? 그리고 이러한 수학적 이해는 어떤 가치를 갖는가? '수학적 이해의 가치'는 대형언어모형의 수학적 발견이 우후죽순처럼 생겨나는 현 시점에서 점점 논쟁적인 화두가 되어가고 있다. 본 발표에서는 인공지능 담론에서 인용되는 이른바 '가치 정렬' 개념을 빌어 전통적으로 수학적 이해가 어떻게 가치 정렬을 이루었는지, 그리고 증명 자동화의 시대에 이러한 가치 정렬이 어떤 변화를 겪고 있는지를 검토할 것이다. 그렇다면 이러한 수학적 이해에 얽힌 변화는 바람직한 흐름인가, 바람직하지 못한 흐름인가? 이 질문에 대한 하나의 대답을 제시하는 대신, 본 발표에서는 이러한 변화의 수용이 갖는 논리적/철학적 귀결을 검토할 것이다. 이를테면 이러한 변화가 '인식적 정당화' 및 '앎' 같은 전통인식론적 개념에 미치는 함축은 무엇인지, 사회인식론적 관점에서 인공지능의 주체성을 판단하는 문제에 대해 어떤 함축을 갖는지, 그리고 수학 (및 과학) 활동의 목적을 잠재적으로 바꿀 것인지 등을 검토함으로써, 수학적 이해에 얽힌 현시점의 급격한 변화를 두고 우리가 가질 수 있는 태도를 점검해볼 실마리를 찾고자 한다.
 
-### Hyoyoon Lee (Sogang University)
+### [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) (Sogang University)
 
 **Preliminaries in Set Theory**
 
@@ -59,7 +59,7 @@ The talk assumes no prior knowledge of hybrid systems or control theory.
 
 iRRAM is a C++ library for Exact Real Computation: processing continuous data (apparently) without approximation errors, by computing in automatically chosen, sufficiently high but finite precision. This report describes the design of an extension to the sequence spaces ℓ^p(ℤ) over ℝ and ℂ, and the mathematical argument behind each design choice. To make the norm computable, the user supplies a tail function alongside the computable sequence. It maps k to an index N such that the p-sum of entries beyond N is at most 2^(-k); the partial norm up to N then approximates the p-norm within 2^(-k) by Minkowski's inequality. The tail function is propagated through the vector space operations by the triangle inequality, with corresponding shifts for sums and scalar multiples. The inner product of ℓ^p and ℓ^q (1/p+1/q=1) and the convolution into ℓ^r (1/r=1/p+1/q−1) are computed via corresponding inequalities on the tail function, using bounds on norms. The conjugacy condition is decidable for rational exponents and checked exactly, whereas for real exponents it remains a precondition. In case p=infinity, there exists no tail function, so the norm is withheld; the type system for p distinguishes these cases. Finally, since iRRAM re-evaluates computations at increasing precision, pseudo-random sequences must be identical on every evaluation; with the help of iRRAM-random library, the seed is fixed across iterations and the sequence depends only on the seed and the prescribed norm bound.
 
-### Yeonhong Kim (Jeonbuk National University)
+### [Yeonhong Kim](https://kyh155727.github.io/) (Jeonbuk National University)
 
 **Deduction theorem of unit-free substructural logics and axiomatic semilinear extensions**
 
