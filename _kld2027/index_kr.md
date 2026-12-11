@@ -65,7 +65,7 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 
 * [김준희](https://kim-joonhee.github.io) (고등과학원)
 * [양은석](https://philpeople.org/profiles/eunsuk-yang) (전북대학교)
-* 이찬우 (아주대학교)
+* [이찬우](https://chanwoo-lee-phil.github.io/) (아주대학교)
 * [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교)
 * [이효윤](https://sites.google.com/view/hyoyoonlee/home) (서강대학교)
 * [전한울](https://hanuljeon95.github.io) (TU Wien)
