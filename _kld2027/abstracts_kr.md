@@ -39,6 +39,16 @@ primary_links:
 
 We briefly review basic concepts of set theory, including the axioms of ZFC, proper classes, ordinals, cardinals, transfinite induction, and cofinality. This talk will provide some background knowledge for the Set Theory Winter School.
 
+### [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교)
+
+**An Introduction to Differential Dynamic Logic**
+
+Differential dynamic logic (dL) is a logic for specifying and reasoning about hybrid systems, which combine discrete controllers with continuous physical dynamics. Such systems arise naturally in many applications, including autonomous vehicles, robotics, and cyber-physical systems.
+
+This introductory talk presents the basic ideas of dL and illustrates how logical reasoning can be used to verify the safety of physical systems. We introduce the syntax, semantics, and basic proof principles of dL through simple examples, highlighting how properties of continuous dynamics can be established without explicitly solving differential equations. We also briefly discuss some of its theoretical properties, including relative completeness and the non-eliminability of differential cuts.
+
+The talk assumes no prior knowledge of hybrid systems or control theory.
+
 
 ## 초청 발표 (학생)
 
