@@ -64,7 +64,7 @@ This year, the Korea Logic Day is held together with the **Set Theory Winter Sch
 
 * [Hanul Jeon](https://hanuljeon95.github.io) (TU Wien)
 * [Joonhee Kim](https://kim-joonhee.github.io) (KIAS)
-* Chanwoo Lee (Ajou University)
+* [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) (Ajou University)
 * [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) (Sogang University)
 * [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) (Seoul National University)
 * [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) (Jeonbuk National University)
