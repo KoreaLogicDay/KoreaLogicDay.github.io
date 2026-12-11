@@ -63,7 +63,7 @@ This year, the Korea Logic Day is held together with the **Set Theory Winter Sch
 ### Invited Talks
 
 * [Hanul Jeon](https://hanuljeon95.github.io) (TU Wien): _"The Cosmic Horror of Mathematical Truth"_
-* [Joonhee Kim](https://kim-joonhee.github.io) (KIAS)
+* [Joonhee Kim](https://kim-joonhee.github.io) (KIAS): _"Modeling Property in Positive Logic"_
 * [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) (Ajou University): _"수학적 이해의 가치 정렬"_
 * [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) (Sogang University): _"Preliminaries in Set Theory"_
 * [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) (Seoul National University): _"An Introduction to Differential Dynamic Logic"_
