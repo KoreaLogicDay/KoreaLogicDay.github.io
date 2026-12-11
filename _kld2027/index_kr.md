@@ -65,16 +65,16 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 
 * [김준희](https://kim-joonhee.github.io) (고등과학원)
 * [양은석](https://philpeople.org/profiles/eunsuk-yang) (전북대학교)
-* [이찬우](https://chanwoo-lee-phil.github.io/) (아주대학교)
-* [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교)
-* [이효윤](https://sites.google.com/view/hyoyoonlee/home) (서강대학교)
+* [이찬우](https://chanwoo-lee-phil.github.io/) (아주대학교): _"수학적 이해의 가치 정렬"_
+* [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교): _"An Introduction to Differential Dynamic Logic"_
+* [이효윤](https://sites.google.com/view/hyoyoonlee/home) (서강대학교): _"Preliminaries in Set Theory"_
 * [전한울](https://hanuljeon95.github.io) (TU Wien)
 
 ### 초청 발표 (학생)
 
-* [김연홍](https://kyh155727.github.io/) (전북대학교)
-* 박찬진 (울산과학기술원)
-* Jaden Jorradol (KAIST)
+* [김연홍](https://kyh155727.github.io/) (전북대학교): _"단위상항 없는 준구조 논리의 연역 정리와 공리적 준선형 확장"_
+* 박찬진 (울산과학기술원): _"계산 가능성과 기하학"_
+* Jaden Jorradol (KAIST): _"Implementation of p-summable sequence on iRRAM"_
 
 ### 집합론 겨울학교
 
