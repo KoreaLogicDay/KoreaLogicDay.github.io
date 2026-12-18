@@ -67,7 +67,7 @@ This year, the Korea Logic Day is held together with the **Set Theory Winter Sch
 * [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) (Ajou University): _"수학적 이해의 가치 정렬"_
 * [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) (Sogang University): _"Preliminaries in Set Theory"_
 * [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) (Seoul National University): _"An Introduction to Differential Dynamic Logic"_
-* [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) (Jeonbuk National University)
+* [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) (Jeonbuk National University): TBA
 
 ### Invited Talks (Students)
 
