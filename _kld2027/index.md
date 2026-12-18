@@ -88,8 +88,6 @@ The abstracts of the talks and lectures can be found [here](abstracts).
 
 ## Schedule
 
-## Schedule
-
 All times are in Korea Standard Time (KST, UTC+9).
 
 - **Day 1, January 14 (Thu)**: Invited talks and the Set Theory Winter School
