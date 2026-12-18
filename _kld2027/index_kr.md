@@ -110,8 +110,8 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 | 14:10-14:20 | - | 휴식 |
 | 14:20-15:00 | 추후 공지 | 발표 5 |
 | 15:00-15:10 | - | 휴식 |
-| 15:10-16:00 | [이효윤](https://sites.google.com/view/hyoyoonlee/home) | 발표 6(학부 집합론 퀵리뷰) |
-| 16:00-16:15 | - | 휴식(학부 집합론 질의 응답) |
+| 15:10-16:00 | [이효윤](https://sites.google.com/view/hyoyoonlee/home) | 학부 집합론 퀵리뷰 |
+| 16:00-16:15 | - | 학부 집합론 질의 응답 |
 | 16:15-17:30 | [김병한](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing 강연 ① |
 
 ### 1월 15일 금요일
@@ -123,7 +123,7 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 | 10:55-12:10 | [김병한](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing 강연 ③ |
 | 12:10-13:30 | - | 점심 |
 | 13:30-14:45 | [김병한](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing 강연 ④ |
-| 14:45-15:00 | - | 휴식(집합론 질의 응답 및 토의) |
+| 14:45-15:00 | - | 집합론 질의 응답 및 토의 |
 | 15:00-15:40 | 추후 공지 | 학생 발표 1 |
 | 15:40-15:50 | - | 휴식 |
 | 15:50-16:30 | 추후 공지 | 학생 발표 2 |
