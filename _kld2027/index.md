@@ -92,6 +92,10 @@ The abstracts of the talks and lectures can be found [here](abstracts).
 
 All times are in Korea Standard Time (KST, UTC+9).
 
+- **Day 1, January 14 (Thu)**: Invited talks and the Set Theory Winter School
+- **Day 2, January 15 (Fri)**: Invited talks (students) and the Set Theory Winter School
+- **Day 3, January 16 (Sat)**: Set Theory Winter School
+
 ### Thursday, January 14
 
 | Time | Speaker | Title |
@@ -138,9 +142,6 @@ All times are in Korea Standard Time (KST, UTC+9).
 | 10:55-12:10 | TBA | Forcing Lecture 6 |
 | 12:10-13:30 | - | Lunch |
 
-- **Day 1, January 14 (Thu)**: Invited talks and the Set Theory Winter School
-- **Day 2, January 15 (Fri)**: Invited talks (students) and the Set Theory Winter School
-- **Day 3, January 16 (Sat)**: Set Theory Winter School
 
 <!--
   When the detailed schedule is ready, replace "The detailed schedule will be announced later."
