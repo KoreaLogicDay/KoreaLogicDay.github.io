@@ -103,13 +103,13 @@ All times are in Korea Standard Time (KST, UTC+9).
 | 10:10-10:20 | - | Break |
 | 10:20-11:00 | [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) | 수학적 이해의 가치 정렬 |
 | 11:00-11:10 | - | Break |
-| 11:10-11:50 | [Hanul Jeon](https://hanuljeon95.github.io) | Preliminaries in Set Theory |
+| 11:10-11:50 | [Hanul Jeon](https://hanuljeon95.github.io) | The Cosmic Horror of Mathematical Truth |
 | 11:50-13:30 | - | Group photo and lunch |
 | 13:30-14:10 | [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) | An Introduction to Differential Dynamic Logic |
 | 14:10-14:20 | - | Break |
 | 14:20-15:00 | [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) | TBA |
 | 15:00-15:10 | - | Break |
-| 15:10-16:00 | [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) | A quick review of undergraduate set theory |
+| 15:10-16:00 | [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) | Preliminaries in Set Theory |
 | 16:00-16:15 | - | Q&A on undergraduate set theory |
 | 16:15-17:30 | [Byunghan Kim](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing Lecture 1 |
 
