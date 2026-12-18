@@ -99,15 +99,15 @@ All times are in Korea Standard Time (KST, UTC+9).
 | Time | Speaker | Title |
 | --- | --- | --- |
 | 09:20-09:30 | - | Opening remarks |
-| 09:30-10:10 | TBA | Talk 1 |
+| 09:30-10:10 | [Joonhee Kim](https://kim-joonhee.github.io) | Modeling property in positive logic |
 | 10:10-10:20 | - | Break |
-| 10:20-11:00 | TBA | Talk 2 |
+| 10:20-11:00 | [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) | 수학적 이해의 가치 정렬 |
 | 11:00-11:10 | - | Break |
-| 11:10-11:50 | TBA | Talk 3 |
+| 11:10-11:50 | [Hanul Jeon](https://hanuljeon95.github.io) | Preliminaries in Set Theory |
 | 11:50-13:30 | - | Group photo and lunch |
-| 13:30-14:10 | TBA | Talk 4 |
+| 13:30-14:10 | [Hyunwoo Lee](https://sf.snu.ac.kr/hyunwoo.lee/) | An Introduction to Differential Dynamic Logic |
 | 14:10-14:20 | - | Break |
-| 14:20-15:00 | TBA | Talk 5 |
+| 14:20-15:00 | [Eunsuk Yang](https://philpeople.org/profiles/eunsuk-yang) | TBA |
 | 15:00-15:10 | - | Break |
 | 15:10-16:00 | [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) | A quick review of undergraduate set theory |
 | 16:00-16:15 | - | Q&A on undergraduate set theory |
@@ -123,11 +123,11 @@ All times are in Korea Standard Time (KST, UTC+9).
 | 12:10-13:30 | - | Lunch |
 | 13:30-14:45 | [Byunghan Kim](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing Lecture 4 |
 | 14:45-15:00 | - | Q&A and discussion on set theory |
-| 15:00-15:40 | TBA | Student Talk 1 |
+| 15:00-15:40 | [Yeonhong Kim](https://kyh155727.github.io/) | Deduction theorem of unit-free substructural logics and axiomatic semilinear extensions |
 | 15:40-15:50 | - | Break |
-| 15:50-16:30 | TBA | Student Talk 2 |
+| 15:50-16:30 | Jaden Jorradol | Implementation of p-summable sequence on iRRAM |
 | 16:30-16:40 | - | Break |
-| 16:40-17:20 | TBA | Student Talk 3 |
+| 16:40-17:20 | Chanjin Park | Computability and geometry |
 | 17:20-17:30 | - | Break |
 | 17:30-18:00 | - | Korean Association for Mathematical Logic meeting |
 
