@@ -104,13 +104,13 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 | 10:10-10:20 | - | 휴식 |
 | 10:20-11:00 | [이찬우](https://chanwoo-lee-phil.github.io/) | 수학적 이해의 가치 정렬 |
 | 11:00-11:10 | - | 휴식 |
-| 11:10-11:50 | [전한울](https://hanuljeon95.github.io) | Preliminaries in Set Theory |
+| 11:10-11:50 | [전한울](https://hanuljeon95.github.io) | The Cosmic Horror of Mathematical Truth |
 | 11:50-13:30 | - | 단체사진 및 점심 |
 | 13:30-14:10 | [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) | An Introduction to Differential Dynamic Logic |
 | 14:10-14:20 | - | 휴식 |
 | 14:20-15:00 | [양은석](https://philpeople.org/profiles/eunsuk-yang) | TBA |
 | 15:00-15:10 | - | 휴식 |
-| 15:10-16:00 | [이효윤](https://sites.google.com/view/hyoyoonlee/home) | 학부 집합론 퀵리뷰 |
+| 15:10-16:00 | [이효윤](https://sites.google.com/view/hyoyoonlee/home) | Preliminaries in Set Theory |
 | 16:00-16:15 | - | 학부 집합론 질의 응답 |
 | 16:15-17:30 | [김병한](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing 강연 ① |
 
