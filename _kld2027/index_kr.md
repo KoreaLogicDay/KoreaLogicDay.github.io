@@ -63,7 +63,7 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 
 ### 초청 발표
 
-* [김준희](https://kim-joonhee.github.io) (고등과학원): _"Modeling Property in Positive Logic”_
+* [김준희](https://kim-joonhee.github.io) (고등과학원): _"Modeling property in positive logic”_
 * [양은석](https://philpeople.org/profiles/eunsuk-yang) (전북대학교)
 * [이찬우](https://chanwoo-lee-phil.github.io/) (아주대학교): _"수학적 이해의 가치 정렬"_
 * [이현우](https://sf.snu.ac.kr/hyunwoo.lee/) (서울대학교): _"An Introduction to Differential Dynamic Logic"_
@@ -100,7 +100,7 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 | 시간 | 발표자 | 발표제목 |
 | --- | --- | --- |
 | 09:20-09:30 | - | 인사 |
-| 09:30-10:10 | [김준희](https://kim-joonhee.github.io) | Modeling Property in Positive Logic |
+| 09:30-10:10 | [김준희](https://kim-joonhee.github.io) | Modeling property in positive logic |
 | 10:10-10:20 | - | 휴식 |
 | 10:20-11:00 | [이찬우](https://chanwoo-lee-phil.github.io/) | 수학적 이해의 가치 정렬 |
 | 11:00-11:10 | - | 휴식 |
@@ -126,9 +126,9 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 | 14:45-15:00 | - | 집합론 질의 응답 및 토의 |
 | 15:00-15:40 | [김연홍](https://kyh155727.github.io/) | 단위상항 없는 준구조 논리의 연역 정리와 공리적 준선형 확장 |
 | 15:40-15:50 | - | 휴식 |
-| 15:50-16:30 | Jaden Jorradol (KAIST) | Implementation of p-summable sequence on iRRAM |
+| 15:50-16:30 | Jaden Jorradol | Implementation of p-summable sequence on iRRAM |
 | 16:30-16:40 | - | 휴식 |
-| 16:40-17:20 | 박찬진 (울산과학기술원) | 계산 가능성과 기하학 |
+| 16:40-17:20 | 박찬진 | 계산 가능성과 기하학 |
 | 17:20-17:30 | - | 휴식 |
 | 17:30-18:00 | - | 대한수리논리학회 회의 |
 
