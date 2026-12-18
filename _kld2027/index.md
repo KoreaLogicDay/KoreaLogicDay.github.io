@@ -88,7 +88,55 @@ The abstracts of the talks and lectures can be found [here](abstracts).
 
 ## Schedule
 
-The detailed schedule will be announced later.
+## Schedule
+
+All times are in Korea Standard Time (KST, UTC+9).
+
+### Thursday, January 14
+
+| Time | Speaker | Title |
+| --- | --- | --- |
+| 09:20-09:30 | - | Opening remarks |
+| 09:30-10:10 | TBA | Talk 1 |
+| 10:10-10:20 | - | Break |
+| 10:20-11:00 | TBA | Talk 2 |
+| 11:00-11:10 | - | Break |
+| 11:10-11:50 | TBA | Talk 3 |
+| 11:50-13:30 | - | Group photo and lunch |
+| 13:30-14:10 | TBA | Talk 4 |
+| 14:10-14:20 | - | Break |
+| 14:20-15:00 | TBA | Talk 5 |
+| 15:00-15:10 | - | Break |
+| 15:10-16:00 | TBA | Talk 6 (A quick review of undergraduate set theory) |
+| 16:00-16:15 | - | Break (Q&A on undergraduate set theory) |
+| 16:15-17:30 | TBA | Forcing Lecture 1 |
+
+### Friday, January 15
+
+| Time | Speaker | Title |
+| --- | --- | --- |
+| 09:30-10:45 | TBA | Forcing Lecture 2 |
+| 10:45-10:55 | - | Break |
+| 10:55-12:10 | TBA | Forcing Lecture 3 |
+| 12:10-13:30 | - | Lunch |
+| 13:30-14:45 | TBA | Forcing Lecture 4 |
+| 14:45-15:00 | - | Break (Q&A and discussion on set theory) |
+| 15:00-15:40 | TBA | Student Talk 1 |
+| 15:40-15:50 | - | Break |
+| 15:50-16:30 | TBA | Student Talk 2 |
+| 16:30-16:40 | - | Break |
+| 16:40-17:20 | TBA | Student Talk 3 |
+| 17:20-17:30 | - | Break |
+| 17:30-18:00 | - | Korean Association for Mathematical Logic meeting |
+
+### Saturday, January 16
+
+| Time | Speaker | Title |
+| --- | --- | --- |
+| 09:30-10:45 | TBA | Forcing Lecture 5 |
+| 10:45-10:55 | - | Break |
+| 10:55-12:10 | TBA | Forcing Lecture 6 |
+| 12:10-13:30 | - | Lunch |
 
 - **Day 1, January 14 (Thu)**: Invited talks and the Set Theory Winter School
 - **Day 2, January 15 (Fri)**: Invited talks (students) and the Set Theory Winter School
