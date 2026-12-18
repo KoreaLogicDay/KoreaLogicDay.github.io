@@ -28,6 +28,12 @@ Text of the abstract.
 
 ## Invited Talks
 
+### [Hanul Jeon](https://hanuljeon95.github.io) (TU Wien)
+
+**The Cosmic Horror of Mathematical Truth**
+
+괴델의 불완전성 정리는 충분한 산술을 포함하는 재귀적으로 공리화 가능한 건전한 이론마다 참이지만 그 이론에서 증명할 수 없는 명제가 존재함을 보여주었다. 그런데 그러한 명제들은 과연 우리에게서 얼마나 멀리 떨어져 있을까? 증명할 수 있는 명제라면 그 증명이 얼마나 어려울지 미리 알 수 있을까? 더 나아가, 우리가 증명하고자 하는 명제를 진술하는 것조차 우리의 능력을 벗어나는 일일 수 있을까? 이번 발표에서는 논리학적 도구를 통해 이러한 질문들을 살펴볼 것이다.
+
 ### [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) (Ajou University)
 
 **수학적 이해의 가치 정렬**
