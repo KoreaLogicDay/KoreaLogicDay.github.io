@@ -109,8 +109,8 @@ All times are in Korea Standard Time (KST, UTC+9).
 | 14:10-14:20 | - | Break |
 | 14:20-15:00 | TBA | Talk 5 |
 | 15:00-15:10 | - | Break |
-| 15:10-16:00 | [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) | Talk 6 (A quick review of undergraduate set theory) |
-| 16:00-16:15 | - | Break (Q&A on undergraduate set theory) |
+| 15:10-16:00 | [Hyoyoon Lee](https://sites.google.com/view/hyoyoonlee/home) | A quick review of undergraduate set theory |
+| 16:00-16:15 | - | Q&A on undergraduate set theory |
 | 16:15-17:30 | [Byunghan Kim](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing Lecture 1 |
 
 ### Friday, January 15
@@ -122,7 +122,7 @@ All times are in Korea Standard Time (KST, UTC+9).
 | 10:55-12:10 | [Byunghan Kim](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing Lecture 3 |
 | 12:10-13:30 | - | Lunch |
 | 13:30-14:45 | [Byunghan Kim](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/english) | Forcing Lecture 4 |
-| 14:45-15:00 | - | Break (Q&A and discussion on set theory) |
+| 14:45-15:00 | - | Q&A and discussion on set theory |
 | 15:00-15:40 | TBA | Student Talk 1 |
 | 15:40-15:50 | - | Break |
 | 15:50-16:30 | TBA | Student Talk 2 |
