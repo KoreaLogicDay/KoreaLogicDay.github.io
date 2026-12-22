@@ -161,7 +161,12 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 <!-- 예시:
 행사 참가를 위해서는 **2027년 1월 5일까지** [등록 양식](https://forms.gle/xxxxxxxx)을 통해 등록해 주세요.
 -->
-행사 참가를 위해서는 **2026년 12월 20일까지** [등록 양식](https://docs.google.com/forms/d/e/1FAIpQLScwkKsry4NgVZCEbI9C6npa1rsayoFEweR78pJjBdH7HD6zDQ/viewform?usp=publish-editor)을 통해 등록해 주세요.
+
+등록이 마감되었습니다.
+
+<!--행사 참가를 위해서는 **2026년 12월 20일까지** [등록 양식](https://docs.google.com/forms/d/e/1FAIpQLScwkKsry4NgVZCEbI9C6npa1rsayoFEweR78pJjBdH7HD6zDQ/viewform?usp=publish-editor)을 통해 등록해 주세요.
+-->
+
 
 
 ## 장소
