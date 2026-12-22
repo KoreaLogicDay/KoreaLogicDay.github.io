@@ -161,8 +161,12 @@ All times are in Korea Standard Time (KST, UTC+9).
 <!-- Example line:
 To participate in the event, please register by **January 5, 2027** using [this form](https://forms.gle/xxxxxxxx).
 -->
-To participate in the event, please register by **December 20, 2026** using [this form](https://docs.google.com/forms/d/e/1FAIpQLScwkKsry4NgVZCEbI9C6npa1rsayoFEweR78pJjBdH7HD6zDQ/viewform?usp=publish-editor).
 
+Registration is now closed.
+
+<!--
+To participate in the event, please register by **December 20, 2026** using [this form](https://docs.google.com/forms/d/e/1FAIpQLScwkKsry4NgVZCEbI9C6npa1rsayoFEweR78pJjBdH7HD6zDQ/viewform?usp=publish-editor).
+-->
 
 ## Venue
 
