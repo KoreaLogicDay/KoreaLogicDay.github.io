@@ -34,6 +34,12 @@ Text of the abstract.
 
 괴델의 불완전성 정리는 충분한 산술을 포함하는 재귀적으로 공리화 가능한 건전한 이론마다 참이지만 그 이론에서 증명할 수 없는 명제가 존재함을 보여주었다. 그런데 그러한 명제들은 과연 우리에게서 얼마나 멀리 떨어져 있을까? 증명할 수 있는 명제라면 그 증명이 얼마나 어려울지 미리 알 수 있을까? 더 나아가, 우리가 증명하고자 하는 명제를 진술하는 것조차 우리의 능력을 벗어나는 일일 수 있을까? 이번 발표에서는 논리학적 도구를 통해 이러한 질문들을 살펴볼 것이다.
 
+### [Joonhee Kim](https://kim-joonhee.github.io) (KIAS)
+
+**Modeling property in positive logic**
+
+In recent years, positive logic has been increasingly studied as an alternative to classical first-order logic. Roughly speaking, positive logic is the same as classical first-order logic except that negation is not allowed in the construction of well-formed formulas. Interestingly, classical first-order logic can also be regarded as a special case of positive logic, by taking its Morleyization. The study of generalized indiscernibles and modeling property in classical first-order theories has led to a number of interesting results. It deals with a form of homogeneity of sets of parameters indexed by structures. For a given set of parameters indexed by a structure I, the modeling property of I guarantees the existence of an I-indiscernible that preserves all the information encoded in the EM-type of the original indexed set. It is known that in classical first-order theory, the modeling property of I can be characterized in terms of its structural Ramsey property. In this talk, I will explain how we can define the modeling property in positive logic and why it is difficult to study it in the same way as in classical first-order logic. I will also present some recent work on this topic.
+
 ### [Chanwoo Lee](https://chanwoo-lee-phil.github.io/) (Ajou University)
 
 **수학적 이해의 가치 정렬**
