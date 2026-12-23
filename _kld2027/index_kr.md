@@ -198,6 +198,7 @@ _알프레드 타르스키_ 는 1901년 1월 14일에 태어났으며 _쿠르트
 
 ### 조직위원회
 
+- [김병한](https://sites.google.com/yonsei.ac.kr/byunghankimshomepage/korean?authuser=0), 연세대학교, 서울
 - [김준희](https://kim-joonhee.github.io), 고등과학원, 서울
 - [박세원](https://sewonpark.com/), IMFM, 류블랴나, 슬로베니아
 - [이정욱](https://sites.google.com/site/leejunguk0323/home), 국립창원대학교, 창원
